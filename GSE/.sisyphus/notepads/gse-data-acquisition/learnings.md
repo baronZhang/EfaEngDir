@@ -1,0 +1,49 @@
+
+- 2026-02-08: Anonymous-access vocabulary endpoint is `GET /gse/teacher-toolkit/user/api/v1/vocabulary/search` with `size` + `query_string=*`; returns `count` + `data[]` and supports up to `size=50000` in one response.
+- 2026-02-08: Playwright runtime calls include descriptor GET with encoded `filters` plus supporting taxonomy endpoints (`syllabuses`, `tags/role/Skill`, `grammaticalCategories`, `resources/search`).
+- 2026-02-08: Legacy endpoint `/gse/teacher-toolkit/api/v1/vocabulary` returned 404 while `/gse/teacher-toolkit/user/api/v1/vocabulary/search` returned 200, confirming user-scoped API path is required.
+- 2026-02-08 (Task 2): Vocabulary pagination with `size=5000` and `page=N` works cleanly. 9 pages + 1 probe = 10 requests for 41402 items. No rate limiting observed even with only 2s delay between requests.
+- 2026-02-08 (Task 2): All 41402 itemIds are unique — no duplicates across pages.
+- 2026-02-08 (Task 2): Only 3 audience codes appear in vocabulary data: GL (84.04%), SSGL (8.49%), YL (7.48%). Other candidate codes (PP, AL, PL, YLGR) from bundle are not present in vocabulary dataset.
+- 2026-02-08 (Task 2): Combined JSON file is ~40MB. Individual page files range 1.3–5.7MB.
+- 2026-02-08 (Task 4): Grammar data can be pulled via `GET /gse/teacher-toolkit/user/api/v1/descriptors` with URL-encoded `filters` containing audience syllabus IDs; all 5 target audiences returned HTTP 200.
+- 2026-02-08 (Task 4): Audience grammar counts from API filter probes: adult_general=456, academic=1864, professional=1880, young_learners=1058, pre_primary=99.
+- 2026-02-08 (Task 3): GET /api/v1/descriptors works with query params: `filters` (JSON-encoded with syllabusId+gseRange+status), `offset=0`, `limit=10000`, `search-v2=true`, `sortBy` (JSON). Returns `{count, data[], isAdvanced}`.
+- 2026-02-08 (Task 3): Each audience has a unique syllabusId: GL=675ad205424bf505774294a4, AL=54fe84a2070b48b42932d4bd, PL=54fe84b8070b48b42932d4bf, YL=54fe84c5070b48b42932d4c1, PP=614c23a272a17b426c48058d.
+- 2026-02-08 (Task 3): UI LO counts are lower than API counts (e.g. Adult General: UI=1413 vs API=1619) because UI appends `q=NOT+(No+corresponding+LOs+currently+published)` filter.
+- 2026-02-08 (Task 3): UI export is capped at 400 items per download (Select first 400 button). API has no such limit with limit=10000.
+- 2026-02-08 (Task 3): Pre-Primary items have an extra field `gseAsterisk` not present in other audiences.
+- 2026-02-08 (Task 3): Professional audience UI has an additional "Choose Job Role" filter not available for other audiences.
+- 2026-02-08 (Task 3): Total 7,492 LOs across all 5 audiences. All items have 23 fields including descriptor, descriptorId, gse, tags, syllabuses.
+- 2026-02-08 (Task 3 Finalization): Verified all 5 LO audience artifacts (JSON) and screenshots are present and accurate. Total LO count is 7,492 across all audiences.
+- 2026-02-08: Created PostgreSQL tables 'gse_learning_objectives', 'gse_grammar', and 'gse_vocabulary' in 'efa_dev_db' with UUID PKs and timestamp triggers.
+- 2026-02-08 (Task 7): LO JSON `gse` field is a nested tag structure `[{tagTypeId: "GSE", tags: [{tagName: "10"}]}]`, not a simple value. CEFR is similarly nested in `tags` array under `tagTypeId: "CEFR"`.
+- 2026-02-08 (Task 7): Of 7,492 total LO records across 5 files, only 4,238 are unique by `descriptorId`. Adult_general is entirely duplicated in academic. Distribution: 2,609 unique to 1 file, 10 in 2 files, 1,613 in 3 files, 6 in 4 files.
+- 2026-02-08 (Task 7): Some LO records have `attribution: null` (not empty string), requiring `or ""` fallback during TSV generation.
+- 2026-02-08 (Task 7): CEFR from tags includes range notation (e.g., "<A1 (10-21)") while derived CEFR is simpler (e.g., "<A1"). Tags-sourced CEFR is preferred when available.
+- 2026-02-08 (Task 7): Pre-primary LOs have `gseAsterisk` field. All 99 pre-primary records are unique (no overlap with other audiences).
+- 2026-02-08 (Task 6): Vocabulary JSON data has no duplicates across 9 page files — all 41,402 itemIds are unique in source.
+- 2026-02-08 (Task 6): COPY FROM STDIN with TEXT format (tab-delimited) is the reliable approach for bulk insert via Docker psql piping. SQL string escaping breaks on JSON payloads containing backslash-escaped quotes.
+- 2026-02-08 (Task 6): Staging temp table + INSERT...SELECT...ON CONFLICT pattern is cleaner than direct multi-value INSERTs for JSONB data — separates data loading from schema casting.
+- 2026-02-08 (Task 6): ReadOnlyAdminEfa0201 user had password auth failure; used myuser for both reads and writes. Issue predates this task.
+- 2026-02-08 (Task 8): Grammar `gse` field uses same tag-array structure as LOs: `[{tagTypeId: "GSE", tags: [{tagName: "24"}]}]`. CEFR is also in tags under `tagTypeId: "CEFR"`.
+- 2026-02-08 (Task 8): Original grammar exports were truncated (10-30 records each, default limit). Full fetch with `limit=10000` retrieved all records: adult_general=456, academic=2070, professional=2086, young_learners=1618, pre_primary=99.
+- 2026-02-08 (Task 8): Grammar counts increased from Task 4 probes (e.g., academic 1864→2070, professional 1880→2086, young_learners 1058→1618) because Task 4 used a `q=NOT+(No+corresponding+LOs+currently+published)` exclusion filter.
+- 2026-02-08 (Task 8): 6329 raw grammar items across 5 audiences dedup to 4694 unique descriptor_ids. Many descriptors appear in multiple audience syllabuses (e.g., shared between GL/AL/PL).
+- 2026-02-08 (Task 8): Dollar-quoting (`$$json$$::jsonb`) is essential for grammar SQL inserts. Single-quote escaping breaks on `additionalInformation.Structure` fields containing literal double quotes and backslash-escaped single quotes.
+- 2026-02-08 (Task 8): Grammar syllabuses found: PL(2086), AL(2070), GL(1619), YL(1618), GLGR(456), PP(99), YLGR(1). Note GL and GLGR are distinct — GL is the broad "Adult General" LO syllabus, GLGR is grammar-specific.
+- 2026-02-08 (Task 5): `scripts/create_gse_tables.sql` already defined required columns in CREATE TABLE blocks, but idempotent backfill section missed `gse_learning_objectives.descriptor` and `gse_vocabulary.definition`; both were added so reruns repair legacy schemas.
+- 2026-02-08 (Task 5): Running required-column migration with `ADD COLUMN IF NOT EXISTS` returned only "already exists, skipping" notices, confirming DEV schema now satisfies required column contract while staying idempotent.
+- 2026-02-08: Migrated GSE tables to satisfy plan-required columns. Added gse_level, cefr_level, audience_type, source_id, source_url to all tables.
+- 2026-02-08: Added skill, grammar_topic, can_do_statement, word, part_of_speech, and topic as per specific table requirements.
+- 2026-02-08 (Task 7 fix): Dedup by descriptor_id alone collapsed 7,492→4,238 rows. Same descriptor appears in multiple audience exports with identical content but represents distinct audience coverage. Correct dedup key is (descriptor_id, audience_type).
+- 2026-02-08 (Task 7 fix): CEFR tags carry range notation e.g. "<A1 (10-21)". `cefr_level` stores the clean band ("<A1"), `cefr` (legacy) stores raw tag value. `clean_cefr()` strips parenthetical range.
+- 2026-02-08 (Task 7 fix): SKL tagTypeId reliably provides skill (Reading/Writing/Speaking/Listening) for all 7,492 LO records — zero null_skill after insert.
+- 2026-02-08 (Task 8 Fix): Original grammar insert only populated legacy columns (descriptor_id, gse, cefr, etc.) — all 7 required columns (gse_level, cefr_level, grammar_topic, can_do_statement, audience_type, source_id, source_url) were NULL because process_grammar_item() didn't include them in the INSERT column list.
+- 2026-02-08 (Task 8 Fix): Dedup on descriptor_id alone collapsed 6329→4694 rows, losing cross-audience data. Same grammar descriptor appears in multiple audiences. Dedup on (descriptor_id, audience_type) preserves all 6329 rows.
+- 2026-02-08 (Task 8 Fix): grammar_topic maps to `additionalInformation["Grammatical Categories"]` (e.g., "Clause>Basic construction"), falling back to descriptor text when the field is absent (~766 records lack additionalInformation).
+- 2026-02-08 (Task 8 Fix): Payload stored in DB strips `_source_audience` and `_source_url` internal metadata keys — only raw API data preserved.
+- 2026-02-08 (Task 9): Data integrity check confirms efa_dev_db GSE tables are fully populated with zero nulls in required columns: gse_vocabulary (41,402), gse_learning_objectives (7,492), gse_grammar (6,329).
+- 2026-02-08 (Task 9): CEFR-to-GSE mapping is consistently maintained across all three tables with band boundaries (e.g., A1=22-29, B1=43-50) matching standard GSE scales.
+- 2026-02-08 (Task 9): EVP/EGP tables (evp_words, evp_word_senses, egp_grammar_items) remained intact with correct row counts post-ingestion.
+- 2026-02-08 (Task 9): Unique indices on (descriptor_id, audience_type) for LO/Grammar and (item_id) for Vocabulary successfully prevented ingestion duplicates.

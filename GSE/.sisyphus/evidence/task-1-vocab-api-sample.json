@@ -1,0 +1,752 @@
+{
+  "count": 41402,
+  "data": [
+    {
+      "itemId": "ua8444abd28d0e715-00051ee1.96ca9485.06cdcbf8.23927c7f",
+      "expression": "avoid judgment",
+      "audioFiles": {
+        "ame": "",
+        "bre": ""
+      },
+      "thesaurus": "",
+      "definition": "to not express an opinion, or to try not to form an opinion, at least for a period of time",
+      "example": "The chairperson should allow for plenty of discussion of the ideas, but avoid judgment him or herself. | Acknowledge how someone is feeling, but avoid judgment.",
+      "audience": "SSGL",
+      "cefr": "B1+ (51-58)",
+      "gse": "54",
+      "grammaticalCategories": [
+        "phrase"
+      ],
+      "collos": [],
+      "variants": [],
+      "topics": [
+        [
+          {
+            "id": "2000",
+            "description": "Collaboration",
+            "level": "1"
+          },
+          {
+            "id": "2001",
+            "description": "Engaging with ideas",
+            "level": "2"
+          },
+          {
+            "id": "2002",
+            "description": "Listening and building on ideas",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2040",
+            "description": "Leadership",
+            "level": "1"
+          },
+          {
+            "id": "2044",
+            "description": "Emotional intelligence",
+            "level": "2"
+          },
+          {
+            "id": "2045",
+            "description": "Identifying emotions",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2040",
+            "description": "Leadership",
+            "level": "1"
+          },
+          {
+            "id": "2060",
+            "description": "Inclusion",
+            "level": "2"
+          },
+          {
+            "id": "2062",
+            "description": "Promoting inclusion",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2040",
+            "description": "Leadership",
+            "level": "1"
+          },
+          {
+            "id": "2060",
+            "description": "Inclusion",
+            "level": "2"
+          },
+          {
+            "id": "2061",
+            "description": "Understanding others",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2040",
+            "description": "Leadership",
+            "level": "1"
+          },
+          {
+            "id": "2050",
+            "description": "Influence",
+            "level": "2"
+          },
+          {
+            "id": "2051",
+            "description": "Building trust",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2040",
+            "description": "Leadership",
+            "level": "1"
+          },
+          {
+            "id": "2050",
+            "description": "Influence",
+            "level": "2"
+          },
+          {
+            "id": "2052",
+            "description": "Inspiring change",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2040",
+            "description": "Leadership",
+            "level": "1"
+          },
+          {
+            "id": "2056",
+            "description": "Integrity",
+            "level": "2"
+          },
+          {
+            "id": "2059",
+            "description": "Maintaining and modelling integrity",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2040",
+            "description": "Leadership",
+            "level": "1"
+          },
+          {
+            "id": "2047",
+            "description": "Working collaboratively",
+            "level": "2"
+          },
+          {
+            "id": "2048",
+            "description": "Identifying and dealing with differences",
+            "level": "3"
+          }
+        ]
+      ],
+      "region": {
+        "note": "",
+        "label": "",
+        "variants": []
+      },
+      "expression_bre": ""
+    },
+    {
+      "itemId": "ua8444abd28d0e715-000c9e77.7b7af5fe.6a6f1e91.37aaa43d",
+      "expression": "county",
+      "audioFiles": {
+        "ame": "",
+        "bre": ""
+      },
+      "thesaurus": "",
+      "definition": "an area of a state or country that has its own local government",
+      "example": "Orange Country, near Los Angeles, tends to be more conservative than its neighbor. | Large parts of the county flooded in the recent storms.",
+      "audience": "SSGL",
+      "cefr": "B1+ (51-58)",
+      "gse": "57",
+      "grammaticalCategories": [
+        "noun"
+      ],
+      "collos": [],
+      "variants": [],
+      "topics": [
+        [
+          {
+            "id": "2089",
+            "description": "Social Responsibility",
+            "level": "1"
+          },
+          {
+            "id": "2096",
+            "description": "Civic engagement",
+            "level": "2"
+          },
+          {
+            "id": "2098",
+            "description": "Positively contributing to society",
+            "level": "3"
+          }
+        ]
+      ],
+      "region": {
+        "note": "",
+        "label": "",
+        "variants": []
+      },
+      "expression_bre": ""
+    },
+    {
+      "itemId": "ua8444abd28d0e715-def287bc.001ae63e.64829bff.bbe3ed78",
+      "expression": "If I were you, I'd...",
+      "audioFiles": {
+        "ame": "",
+        "bre": ""
+      },
+      "thesaurus": "",
+      "definition": "used when telling someone what you think they should do",
+      "example": "If I were you, I'd deal with this first.",
+      "audience": "SSGL",
+      "cefr": "B1 (43-50)",
+      "gse": "50",
+      "grammaticalCategories": [
+        "phrase"
+      ],
+      "collos": [],
+      "variants": [],
+      "topics": [
+        [
+          {
+            "id": "2000",
+            "description": "Collaboration",
+            "level": "1"
+          },
+          {
+            "id": "2001",
+            "description": "Engaging with ideas",
+            "level": "2"
+          },
+          {
+            "id": "2003",
+            "description": "Engaging in group dialogue around differing ideas/opinions",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2000",
+            "description": "Collaboration",
+            "level": "1"
+          },
+          {
+            "id": "2001",
+            "description": "Engaging with ideas",
+            "level": "2"
+          },
+          {
+            "id": "2002",
+            "description": "Listening and building on ideas",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2000",
+            "description": "Collaboration",
+            "level": "1"
+          },
+          {
+            "id": "2005",
+            "description": "Interpersonal communication",
+            "level": "2"
+          },
+          {
+            "id": "2006",
+            "description": "Receiving and giving feedback",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2000",
+            "description": "Collaboration",
+            "level": "1"
+          },
+          {
+            "id": "2008",
+            "description": "Task management",
+            "level": "2"
+          },
+          {
+            "id": "2010",
+            "description": "Making progress on group work",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2000",
+            "description": "Collaboration",
+            "level": "1"
+          },
+          {
+            "id": "2008",
+            "description": "Task management",
+            "level": "2"
+          },
+          {
+            "id": "2009",
+            "description": "Managing work responsibilities within a group",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2024",
+            "description": "Critical thinking",
+            "level": "1"
+          },
+          {
+            "id": "2037",
+            "description": "Improve",
+            "level": "2"
+          },
+          {
+            "id": "2039",
+            "description": "Making improvements",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2040",
+            "description": "Leadership",
+            "level": "1"
+          },
+          {
+            "id": "2050",
+            "description": "Influence",
+            "level": "2"
+          },
+          {
+            "id": "2052",
+            "description": "Inspiring change",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2040",
+            "description": "Leadership",
+            "level": "1"
+          },
+          {
+            "id": "2041",
+            "description": "Initiative",
+            "level": "2"
+          },
+          {
+            "id": "2043",
+            "description": "Adapting to change",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2040",
+            "description": "Leadership",
+            "level": "1"
+          },
+          {
+            "id": "2041",
+            "description": "Initiative",
+            "level": "2"
+          },
+          {
+            "id": "2042",
+            "description": "Taking charge",
+            "level": "3"
+          }
+        ]
+      ],
+      "region": {
+        "note": "",
+        "label": "",
+        "variants": []
+      },
+      "expression_bre": ""
+    },
+    {
+      "itemId": "ua8444abd28d0e715-83a5e8d2.d0d3e03a.90e11b1f.00210e34",
+      "expression": "action",
+      "audioFiles": {
+        "ame": "",
+        "bre": ""
+      },
+      "thesaurus": "",
+      "definition": "the process of doing something, or something that someone does",
+      "example": "They called for urgent action to reduce unemployment. | Her actions probably saved my life.",
+      "audience": "SSGL",
+      "cefr": "B2 (59-66)",
+      "gse": "64",
+      "grammaticalCategories": [
+        "noun"
+      ],
+      "collos": [],
+      "variants": [],
+      "topics": [
+        [
+          {
+            "id": "2000",
+            "description": "Collaboration",
+            "level": "1"
+          },
+          {
+            "id": "2008",
+            "description": "Task management",
+            "level": "2"
+          },
+          {
+            "id": "2010",
+            "description": "Making progress on group work",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2000",
+            "description": "Collaboration",
+            "level": "1"
+          },
+          {
+            "id": "2008",
+            "description": "Task management",
+            "level": "2"
+          },
+          {
+            "id": "2011",
+            "description": "Managing setbacks and challenges in group work",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2000",
+            "description": "Collaboration",
+            "level": "1"
+          },
+          {
+            "id": "2008",
+            "description": "Task management",
+            "level": "2"
+          },
+          {
+            "id": "2009",
+            "description": "Managing work responsibilities within a group",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2040",
+            "description": "Leadership",
+            "level": "1"
+          },
+          {
+            "id": "2053",
+            "description": "Developing shared vision",
+            "level": "2"
+          },
+          {
+            "id": "2055",
+            "description": "Goal setting",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2040",
+            "description": "Leadership",
+            "level": "1"
+          },
+          {
+            "id": "2041",
+            "description": "Initiative",
+            "level": "2"
+          },
+          {
+            "id": "2043",
+            "description": "Adapting to change",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2040",
+            "description": "Leadership",
+            "level": "1"
+          },
+          {
+            "id": "2041",
+            "description": "Initiative",
+            "level": "2"
+          },
+          {
+            "id": "2042",
+            "description": "Taking charge",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2040",
+            "description": "Leadership",
+            "level": "1"
+          },
+          {
+            "id": "2047",
+            "description": "Working collaboratively",
+            "level": "2"
+          },
+          {
+            "id": "2049",
+            "description": "Fostering collaboration",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2066",
+            "description": "Self-management",
+            "level": "1"
+          },
+          {
+            "id": "2082",
+            "description": "Attention to detail",
+            "level": "2"
+          },
+          {
+            "id": "2083",
+            "description": "Maintaining attention",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2066",
+            "description": "Self-management",
+            "level": "1"
+          },
+          {
+            "id": "2075",
+            "description": "Persistence",
+            "level": "2"
+          },
+          {
+            "id": "2077",
+            "description": "Anticipating persistence challenges",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2066",
+            "description": "Self-management",
+            "level": "1"
+          },
+          {
+            "id": "2075",
+            "description": "Persistence",
+            "level": "2"
+          },
+          {
+            "id": "2076",
+            "description": "Persistence behaviors",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2066",
+            "description": "Self-management",
+            "level": "1"
+          },
+          {
+            "id": "2075",
+            "description": "Persistence",
+            "level": "2"
+          },
+          {
+            "id": "2078",
+            "description": "Persistence mindset",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2066",
+            "description": "Self-management",
+            "level": "1"
+          },
+          {
+            "id": "2067",
+            "description": "Planning",
+            "level": "2"
+          },
+          {
+            "id": "2070",
+            "description": "Breaking down tasks",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2066",
+            "description": "Self-management",
+            "level": "1"
+          },
+          {
+            "id": "2067",
+            "description": "Planning",
+            "level": "2"
+          },
+          {
+            "id": "2069",
+            "description": "Estimating time and effort",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2066",
+            "description": "Self-management",
+            "level": "1"
+          },
+          {
+            "id": "2067",
+            "description": "Planning",
+            "level": "2"
+          },
+          {
+            "id": "2071",
+            "description": "Prioritizing",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2066",
+            "description": "Self-management",
+            "level": "1"
+          },
+          {
+            "id": "2067",
+            "description": "Planning",
+            "level": "2"
+          },
+          {
+            "id": "2068",
+            "description": "Setting goals",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2066",
+            "description": "Self-management",
+            "level": "1"
+          },
+          {
+            "id": "2086",
+            "description": "Progress monitoring",
+            "level": "2"
+          },
+          {
+            "id": "2088",
+            "description": "Adapting and adjusting",
+            "level": "3"
+          }
+        ],
+        [
+          {
+            "id": "2066",
+            "description": "Self-management",
+            "level": "1"
+          },
+          {
+            "id": "2086",
+            "description": "Progress monitoring",
+            "level": "2"
+          },
+          {
+            "id": "2087",
+            "description": "Monitoring",
+            "level": "3"
+          }
+        ]
+      ],
+      "region": {
+        "note": "",
+        "label": "",
+        "variants": []
+      },
+      "expression_bre": ""
+    },
+    {
+      "itemId": "ua8444abd28d0e715-00380f93.68e41e7a.6a0728d3.95dd7fbc",
+      "expression": "organization",
+      "audioFiles": {
+        "ame": "",
+        "bre": ""
+      },
+      "thesaurus": "",
+      "definition": "the activity of planning and arranging something so that it is successful or effective",
+      "example": "Putting on a show of this kind involves considerable organisation.",
+      "audience": "SSGL",
+      "cefr": "B2 (59-66)",
+      "gse": "59",
+      "grammaticalCategories": [
+        "noun"
+      ],
+      "collos": [],
+      "variants": [],
+      "topics": [
+        [
+          {
+            "id": "2066",
+            "description": "Self-management",
+            "level": "1"
+          },
+          {
+            "id": "2073",
+            "description": "Organization",
+            "level": "2"
+          },
+          {
+            "id": "2074",
+            "description": "Organizing workspace and materials",
+            "level": "3"
+          }
+        ]
+      ],
+      "region": {
+        "note": "",
+        "label": "",
+        "variants": []
+      },
+      "expression_bre": ""
+    }
+  ]
+}

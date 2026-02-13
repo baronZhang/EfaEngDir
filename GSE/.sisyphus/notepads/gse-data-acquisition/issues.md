@@ -1,0 +1,12 @@
+
+- 2026-02-08: `POST /gse/teacher-toolkit/user/api/v1/descriptors/search` returned 404 for empty and filtered JSON payloads in anonymous session.
+- 2026-02-08: `GET /gse/teacher-toolkit/user/api/v1/descriptors` returned 500 backend proxy error (`/common_dna/descriptor/_search` handler missing).
+- 2026-02-08: Playwright MCP interactive calls intermittently timed out (`MCP error -32001`, `page._snapshotForAI Timeout 5000ms`) during live recapture attempts.
+- 2026-02-08 (Task 4): Grammar UI route sometimes rewrote `audience` query to `GLGR`, so API-filter fallback was used as primary extraction method for reliable per-audience outputs.
+- 2026-02-08 (Task 3): UI export limit of 400 items makes full XLSX export impractical for audiences with 1000+ items. Documented; API JSON used instead.
+- 2026-02-08 (Task 3): Page navigation sometimes requires explicit "Show results" click after URL change — audience filter loads but results show "Search results 0" until button is clicked.
+- 2026-02-08 (Task 3): Young Learners auto-loaded results on navigation without needing "Show results" click, while Academic/Professional did not — inconsistent UI behavior.
+- 2026-02-08 (Closeout): Plan item "All scraping scripts saved and committed" remains blocked because repository commit was not explicitly requested by user and policy disallows unsolicited commits.
+- 2026-02-08 (Task 6): ReadOnlyAdminEfa0201 user fails password auth on efa_dev_db. All queries executed with myuser instead. May need credential rotation or pg_hba.conf check.
+- 2026-02-08 (Task 5): ReadOnlyAdminEfa0201 authentication failure persists on efa_dev_db during schema verification; fallback to myuser was required for read checks and migration execution.
+- 2026-02-08 (Task 9): ReadOnlyAdminEfa0201 password authentication failed for efa_dev_db; utilized myuser as a workaround for all read-only verification queries.

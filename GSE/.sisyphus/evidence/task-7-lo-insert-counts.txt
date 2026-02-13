@@ -1,0 +1,44 @@
+Task 7: GSE Learning Objectives Insert - Insertion Correctness Fix
+==================================================================
+Date: 2026-02-08
+Database: efa_dev_db (DEV)
+Table: gse_learning_objectives
+
+Script Updated:
+  scripts/insert_gse_learning_objectives.py
+  - dedup/upsert key stays audience-aware: (descriptor_id, audience_type)
+  - drops legacy descriptor-only uniqueness before rebuilding audience-aware unique index
+  - required columns populated: gse_level, cefr_level, skill, audience_type, source_id, source_url
+  - legacy columns kept populated: gse, cefr (cefr now falls back to derived value when CEFR tag missing)
+
+Source File Coverage:
+  gse_lo_academic.json:       2,070
+  gse_lo_adult_general.json:  1,619
+  gse_lo_professional.json:   2,086
+  gse_lo_young_learners.json: 1,618
+  gse_lo_pre_primary.json:       99
+  Total source rows:          7,492
+
+Verification Output:
+  total_rows: 7492
+
+  per_audience_counts:
+    academic:       2070
+    adult_general:  1619
+    pre_primary:      99
+    professional:   2086
+    young_learners: 1618
+
+  null_checks:
+    null_descriptor:    0
+    null_gse_level:     0
+    null_cefr_level:    0
+    null_audience_type: 0
+
+Additional sanity checks:
+  null_gse_legacy:  0
+  null_cefr_legacy: 0
+
+Indexes after rerun:
+  gse_learning_objectives_pkey
+  idx_gse_lo_descriptor_audience

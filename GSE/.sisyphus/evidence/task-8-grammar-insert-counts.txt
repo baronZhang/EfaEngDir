@@ -1,0 +1,113 @@
+Task 8: GSE Grammar Insert Evidence (v3 - insertion correctness fix)
+============================================================
+Generated: 2026-02-08T10:47:14.298477+00:00
+
+Source Files:
+  adult_general: gse_grammar_adult_general_full.json
+  academic: gse_grammar_academic_full.json
+  professional: gse_grammar_professional_full.json
+  young_learners: gse_grammar_young_learners_full.json
+  pre_primary: gse_grammar_pre_primary_full.json
+
+Audience Counts (items loaded):
+  adult_general: 456
+  academic: 2070
+  professional: 2086
+  young_learners: 1618
+  pre_primary: 99
+  TOTAL: 6329
+
+Dedup Result (audience-aware):
+  Raw items: 6329
+  Unique by (descriptor_id, audience_type): 6329
+  Rows inserted/upserted: 6329
+
+Required Column Mapping:
+  gse_level      <- gse tag array tagName
+  cefr_level     <- tags[CEFR] or GSE-derived
+  grammar_topic  <- additionalInformation['Grammatical Categories'] or grammaticalCategories or descriptor
+  can_do_statement <- descriptor text (fallback: grammar_topic)
+  audience_type  <- source audience key
+  source_id      <- descriptorId (fallback: descriptiveId)
+  source_url     <- API endpoint URL
+
+Database Output:
+BEGIN
+DO
+DO
+DELETE 6329
+DROP INDEX
+CREATE INDEX
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 300
+INSERT 0 29
+COMMIT
+             metric             | value 
+--------------------------------+-------
+ total_count                    | 6329
+ null_or_empty_descriptor_id    | 0
+ null_or_empty_audience_type    | 0
+ distinct_audiences             | 5
+ duplicate_descriptor_audience  | 0
+ null_or_empty_cefr             | 0
+ null_or_empty_gse_level        | 0
+ null_or_empty_grammar_topic    | 0
+ null_or_empty_source_id        | 0
+ null_or_empty_descriptor       | 0
+ null_or_empty_gse              | 0
+ null_or_empty_cefr_level       | 0
+ null_or_empty_can_do_statement | 0
+ null_or_empty_source_url       | 0
+(14 rows)
+
+            metric             | value 
+-------------------------------+-------
+ audience_count_academic       | 2070
+ audience_count_adult_general  | 456
+ audience_count_pre_primary    | 99
+ audience_count_professional   | 2086
+ audience_count_young_learners | 1618
+(5 rows)
+
+
+Verification:
+  Total rows expected: 6329
+  total_count: 6329
+  distinct_audiences: 5
+  duplicate_descriptor_audience: 0 PASS
+  null_or_empty_gse_level: 0 PASS
+  null_or_empty_cefr_level: 0 PASS
+  null_or_empty_grammar_topic: 0 PASS
+  null_or_empty_can_do_statement: 0 PASS
+  null_or_empty_audience_type: 0 PASS
+  null_or_empty_source_id: 0 PASS
+  null_or_empty_source_url: 0 PASS
+  null_or_empty_descriptor_id: 0 PASS
+  null_or_empty_descriptor: 0 PASS
+  null_or_empty_gse: 0 PASS
+  null_or_empty_cefr: 0 PASS
+  Per audience_type counts (database):
+    academic: 2070
+    adult_general: 456
+    pre_primary: 99
+    professional: 2086
+    young_learners: 1618

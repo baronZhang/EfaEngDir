@@ -1,0 +1,39 @@
+Task 6 Correction: gse_vocabulary required-column backfill & CEFR Normalization
+Date: 2026-02-08
+Database: efa_dev_db (DEV)
+Script: scripts/insert_gse_vocabulary.py
+
+Run result:
+- COPY 41402
+- INSERT 0 41402
+
+Verification null counts (IS NULL):
+- total_rows: 41402
+- null_word: 0
+- null_part_of_speech: 0
+- null_gse_level: 0
+- null_cefr_level: 0
+- null_topic: 0
+- null_audience_type: 0
+- null_source_id: 0
+- null_source_url: 0
+
+CEFR Normalization Verification:
+Final CEFR Level Distribution:
+ cefr_level | count 
+------------+-------
+ <A1        |  1097
+ A1         |  1442
+ A2         |  1639
+ A2+        |  1592
+ B1         |  1507
+ B1+        |  3586
+ B2         |  5100
+ B2+        |  9309
+ C1         | 14129
+ C2         |   644
+ N/A        |  1357
+
+Mismatch count (gse_level vs cefr_level): 0
+Rows updated in DB backfill: 40045
+Mapping logic updated in Python script to handle suffixes like '*' and ' (10-21)'.

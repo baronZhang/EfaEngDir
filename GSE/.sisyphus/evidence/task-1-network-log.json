@@ -1,0 +1,377 @@
+{
+  "captured_via": "playwright_mcp_browser_network_requests",
+  "capture_note": "Includes successful and failed requests; failures captured as statusText FAILED with error note when available.",
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://cdn.cookielaw.org/consent/766187fc-a8ce-45a4-8a66-f1b39b6985c5/766187fc-a8ce-45a4-8a66-f1b39b6985c5.json",
+      "status": 200,
+      "statusText": "200",
+      "note": null
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn.cookielaw.org/consent/766187fc-a8ce-45a4-8a66-f1b39b6985c5/a58111e6-8ecf-45c7-bb02-1fe0e53255f1/en.json",
+      "status": 200,
+      "statusText": "200",
+      "note": null
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn.cookielaw.org/scripttemplates/6.35.0/assets/otFlat.json",
+      "status": 200,
+      "statusText": "200",
+      "note": null
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn.cookielaw.org/scripttemplates/6.35.0/assets/v2/otPcTab.json",
+      "status": 200,
+      "statusText": "200",
+      "note": null
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn.cookielaw.org/scripttemplates/6.35.0/assets/otCookieSettingsButton.json",
+      "status": 200,
+      "statusText": "200",
+      "note": null
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn.cookielaw.org/scripttemplates/6.35.0/assets/otCommonStyles.css",
+      "status": 200,
+      "statusText": "200",
+      "note": null
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/grammar",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/grammar",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/vocabulary",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/vocabulary",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/translations/en.json",
+      "status": 200,
+      "statusText": "200",
+      "note": null
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/api/v1/syllabuses",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/api/v1/tags/role/Skill",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/api/v1/communicativeCategories",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/api/v1/businessSkills",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/api/v1/academicSkills",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/api/v1/occupations/jobFamilies",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=229663504&t=pageview&_s=1&dl=https%3A%2F%2Fenglish.com%2Fgse%2Fteacher-toolkit%2Fuser%2Flo&ul=zh-cn&dt=GSE%20Teacher%20Toolkit&sr=1728x1117&vp=1200x900&_u=QACAAEABAAAAACAAI~&jid=308714434&gjid=332622110&cid=1187984588.1770543013&tid=UA-52533819-2&_gid=1094087924.1770543013&_r=1&_slc=1&gtm=45He6241n81KB24HV2v810485958za200zd810485958&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527906~104528500~104684208~104684211~115938466~115938468~116185181~116185182~116988315~117231334&z=1629806112",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/api/v1/academicSkills",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/api/v1/businessSkills",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/api/v1/occupations/jobFamilies",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/api/v1/communicativeCategories",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/api/v1/tags/role/Skill",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/api/v1/syllabuses",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=229663504&t=pageview&_s=1&dl=https%3A%2F%2Fenglish.com%2Fgse%2Fteacher-toolkit%2Fuser%2Flo&ul=zh-cn&dt=GSE%20Teacher%20Toolkit&sr=1728x1117&vp=1200x900&_u=QACAAEABAAAAACAAI~&jid=308714434&gjid=332622110&cid=1187984588.1770543013&tid=UA-52533819-2&_gid=1094087924.1770543013&_r=1&_slc=1&gtm=45He6241n81KB24HV2v810485958za200zd810485958&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527906~104528500~104684208~104684211~115938466~115938468~116185181~116185182~116988315~117231334&z=1629806112",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/vendor/js/jquery.min.js",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/vendor/pdfmake/pdfmake.min.js",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/vendor/pdfmake/vfs_fonts.js",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/vendor/qrcode/qrcode.js",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/vendor/downloadjs/download.min.js",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/main.js",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn.cookielaw.org/consent/766187fc-a8ce-45a4-8a66-f1b39b6985c5/766187fc-a8ce-45a4-8a66-f1b39b6985c5.json",
+      "status": 200,
+      "statusText": "200",
+      "note": null
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn.cookielaw.org/consent/766187fc-a8ce-45a4-8a66-f1b39b6985c5/a58111e6-8ecf-45c7-bb02-1fe0e53255f1/en.json",
+      "status": 200,
+      "statusText": "200",
+      "note": null
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn.cookielaw.org/scripttemplates/6.35.0/assets/otFlat.json",
+      "status": 200,
+      "statusText": "200",
+      "note": null
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn.cookielaw.org/scripttemplates/6.35.0/assets/v2/otPcTab.json",
+      "status": 200,
+      "statusText": "200",
+      "note": null
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn.cookielaw.org/scripttemplates/6.35.0/assets/otCookieSettingsButton.json",
+      "status": 200,
+      "statusText": "200",
+      "note": null
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn.cookielaw.org/scripttemplates/6.35.0/assets/otCommonStyles.css",
+      "status": 200,
+      "statusText": "200",
+      "note": null
+    },
+    {
+      "method": null,
+      "url": "[GET] https://english.com/gse/teacher-toolkit/user/vocabulary",
+      "status": null,
+      "statusText": "UNPARSED",
+      "note": null
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/vendor/qrcode/qrcode.js",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/main.js",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/vendor/js/jquery.min.js",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/vendor/pdfmake/vfs_fonts.js",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/vendor/pdfmake/pdfmake.min.js",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": "GET",
+      "url": "https://english.com/gse/teacher-toolkit/user/vendor/downloadjs/download.min.js",
+      "status": null,
+      "statusText": "FAILED",
+      "note": "net::ERR_ABORTED"
+    },
+    {
+      "method": null,
+      "url": "[GET] https://english.com/gse/teacher-toolkit/user/css/main.min.css",
+      "status": null,
+      "statusText": "UNPARSED",
+      "note": null
+    },
+    {
+      "method": null,
+      "url": "[GET] https://english.com/gse/teacher-toolkit/user/vendor/js/jquery.min.js",
+      "status": null,
+      "statusText": "UNPARSED",
+      "note": null
+    },
+    {
+      "method": null,
+      "url": "[GET] https://english.com/gse/teacher-toolkit/user/vendor/gtm/stage.js",
+      "status": null,
+      "statusText": "UNPARSED",
+      "note": null
+    },
+    {
+      "method": null,
+      "url": "[GET] https://english.com/gse/teacher-toolkit/user/vendor/pdfmake/pdfmake.min.js",
+      "status": null,
+      "statusText": "UNPARSED",
+      "note": null
+    },
+    {
+      "method": null,
+      "url": "[GET] https://english.com/gse/teacher-toolkit/user/vendor/pdfmake/vfs_fonts.js",
+      "status": null,
+      "statusText": "UNPARSED",
+      "note": null
+    },
+    {
+      "method": null,
+      "url": "[GET] https://english.com/gse/teacher-toolkit/user/vendor/qrcode/qrcode.js",
+      "status": null,
+      "statusText": "UNPARSED",
+      "note": null
+    },
+    {
+      "method": null,
+      "url": "[GET] https://english.com/gse/teacher-toolkit/user/vendor/downloadjs/download.min.js",
+      "status": null,
+      "statusText": "UNPARSED",
+      "note": null
+    },
+    {
+      "method": null,
+      "url": "[GET] https://english.com/gse/teacher-toolkit/user/main.js",
+      "status": null,
+      "statusText": "UNPARSED",
+      "note": null
+    },
+    {
+      "method": null,
+      "url": "[GET] https://english.com/gse/teacher-toolkit/user/vendor/custom/custom.js",
+      "status": null,
+      "statusText": "UNPARSED",
+      "note": null
+    }
+  ]
+}

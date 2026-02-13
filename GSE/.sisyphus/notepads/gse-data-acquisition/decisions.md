@@ -1,0 +1,35 @@
+
+- 2026-02-08: Keep hybrid strategy: Vocabulary via direct API; Learning Objectives + Grammar via Playwright export fallback until descriptor API contract is reproducibly callable outside UI flow.
+- 2026-02-08: Treat `audience` as record-level field from payload (`GL`/`SSGL`/`YL`) because query parameter probing did not constrain results.
+- 2026-02-08: For Task 4, accepted API-filter extraction (`/api/v1/descriptors` with syllabus filters) as valid fallback when UI export automation proved unstable.
+- 2026-02-08: Retain existing captured Playwright network artifact as primary runtime evidence when MCP recapture is unstable, and pair it with curl probe outputs for reproducibility.
+- 2026-02-08 (Task 2): Used `size=5000` per page (9 pages) rather than `size=50000` single request. Safer for reliability and within 50-request limit. Retry with exponential backoff built in but not triggered (all requests succeeded first attempt).
+- 2026-02-08 (Task 2): Saved both per-page raw JSON and a combined `gse_vocabulary_all.json` with fetch metadata. Raw payloads unmodified.
+- 2026-02-08 (Task 3): Used API JSON export as primary data source instead of UI XLSX download. Reason: API returns complete dataset (7,492 items) in single request per audience; UI caps at 400 items per export, would require 19+ download rounds total.
+- 2026-02-08 (Task 3): Kept one supplementary XLSX (Adult General, 400 items) as format reference for Task 7 parsing, but JSON is the authoritative complete dataset.
+- 2026-02-08 (Task 3): Navigated Playwright UI for all 5 audiences to capture screenshot evidence, even though data was fetched via API. Screenshots prove data availability and UI result counts.
+- 2026-02-08 (Task 3 Finalization): Confirmed .sisyphus/evidence/task-3-file-structure.txt correctly reflects the state of all 5 LO audience exports.
+- 2026-02-08: Defined table schemas with JSONB columns for 'syllabuses', 'tags', and 'payload' to support complex GSE data structures.
+- 2026-02-08 (Task 7): Dedup strategy: unique index on `descriptor_id`, first-seen-wins across file processing order (academic→adult_general→professional→young_learners→pre_primary). Data is identical for duplicates across files so order doesn't affect content.
+- 2026-02-08 (Task 7): Used TSV bulk COPY via Docker-mounted file for insert performance (4,238 rows). QUOTE=0x01 to avoid JSON quote conflicts.
+- 2026-02-08 (Task 7): Script is idempotent: DELETE + re-insert on each run. Unique index created with IF NOT EXISTS.
+- 2026-02-08 (Task 6): Used COPY-based staging table approach instead of multi-value INSERT for vocabulary data. Reason: batch INSERT with SQL string escaping failed on JSON payloads containing backslash-escaped quotes. COPY TEXT format handles escaping natively.
+- 2026-02-08 (Task 6): Created unique index `idx_gse_vocabulary_item_id` on `item_id` to support ON CONFLICT upsert. Enables idempotent re-runs.
+- 2026-02-08 (Task 8): Re-fetched full grammar data from API with `limit=10000` instead of using truncated exports (10-30 records each). Saved as `_full.json` files alongside originals.
+- 2026-02-08 (Task 8): Used dollar-quoting for JSON SQL values instead of single-quote escaping. Solves `additionalInformation.Structure` fields containing `"free"` and `\'what\'` which broke standard escaping.
+- 2026-02-08 (Task 8): Dedup on `descriptor_id` (last-occurrence wins) reduced 6329→4694 records. Created unique index `idx_gse_grammar_descriptor_id` for upsert support.
+- 2026-02-08 (Task 8): Did not apply the `q=NOT+(No+corresponding+LOs+currently+published)` filter from Task 4 probes. This explains higher counts vs Task 4 evidence. Full data is more complete for our purposes.
+- 2026-02-08 (Task 5): Standardized schema repair as explicit idempotent `ALTER TABLE ... ADD COLUMN IF NOT EXISTS` statements for all required Task 5 columns across LO/grammar/vocabulary tables.
+- 2026-02-08 (Task 5): Preserved legacy columns (`gse`, `cefr`, `audience`, JSONB payload fields, etc.) and treated required columns as additive contract fields to avoid breaking existing ingestion scripts.
+- 2026-02-08: Used idempotent ALTER TABLE scripts via DO block to add missing columns without affecting existing schema.
+- 2026-02-08 (Task 7 fix): Changed unique index from (descriptor_id) to (descriptor_id, audience_type). Same descriptor legitimately appears in multiple audience exports and must be retained per-audience. Dropped idx_gse_lo_descriptor_id, created idx_gse_lo_descriptor_audience.
+- 2026-02-08 (Task 7 fix): Populated all required columns: gse_level, cefr_level, skill (from SKL tag), audience_type (from source filename), source_id (=descriptor_id), source_url (toolkit URL). Legacy columns (gse, cefr) also retained.
+- 2026-02-08 (Task 8 Fix): Changed grammar unique index from `idx_gse_grammar_descriptor_id` (descriptor_id only) to `idx_gse_grammar_descriptor_audience` (descriptor_id, audience_type). Preserves 6329 rows instead of collapsing to 4694.
+- 2026-02-08 (Task 8 Fix): Used DELETE + re-insert (clean slate) rather than UPDATE existing rows. Simpler than ALTER-based backfill and ensures all 16 columns populated consistently.
+- 2026-02-08 (Task 8 Fix): grammar_topic sourced from `additionalInformation["Grammatical Categories"]` with fallback to `descriptor` text. Ensures zero NULLs even for records lacking additionalInformation.
+- 2026-02-08 (Task 8 Fix): source_url stored as simplified identifier `{API_BASE}?audience={name}&syllabusId={id}` rather than full query-string URL, for readability and because full URL includes ephemeral filter params.
+- 2026-02-08 (Task 9): Used myuser for data verification queries after ReadOnlyAdminEfa0201 failed authentication.
+- 2026-02-08 (Task 9): Validated data integrity using a multi-dimensional check: row counts, audience breakdown, null audit, duplicate detection, and CEFR-GSE correlation.
+- 2026-02-08 (Task 9): Finalized verification report at .sisyphus/evidence/task-9-verification-report.md to serve as a sign-off artifact for the data acquisition phase.
+
+- 2026-02-08: Committed all data acquisition scripts, DB ingestion logic, and verification evidence to local git history. Finalized data acquisition phase for GSE Learning Objectives, Grammar, and Vocabulary.

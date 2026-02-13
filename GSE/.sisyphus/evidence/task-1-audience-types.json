@@ -1,0 +1,92 @@
+{
+  "vocabulary_runtime_audience_values": {
+    "SSGL": 3513,
+    "GL": 34794,
+    "YL": 3095
+  },
+  "vocabulary_total_count": 41402,
+  "observed_candidate_audience_values_from_bundle": [
+    "GL",
+    "YL",
+    "PP",
+    "AL",
+    "PL",
+    "YLGR",
+    "SSGL"
+  ],
+  "audience_query_param_probe_results": [
+    {
+      "audience_param_tested": "GL",
+      "status": 200,
+      "count": 41402,
+      "first_item_audience": "SSGL"
+    },
+    {
+      "audience_param_tested": "SSGL",
+      "status": 200,
+      "count": 41402,
+      "first_item_audience": "SSGL"
+    },
+    {
+      "audience_param_tested": "YL",
+      "status": 200,
+      "count": 41402,
+      "first_item_audience": "SSGL"
+    },
+    {
+      "audience_param_tested": "AL",
+      "status": 200,
+      "count": 41402,
+      "first_item_audience": "SSGL"
+    },
+    {
+      "audience_param_tested": "PL",
+      "status": 200,
+      "count": 41402,
+      "first_item_audience": "SSGL"
+    },
+    {
+      "audience_param_tested": "PP",
+      "status": 200,
+      "count": 41402,
+      "first_item_audience": "SSGL"
+    },
+    {
+      "audience_param_tested": "YLGR",
+      "status": 200,
+      "count": 41402,
+      "first_item_audience": "SSGL"
+    },
+    {
+      "audience_param_tested": "Academic",
+      "status": 200,
+      "count": 41402,
+      "first_item_audience": "SSGL"
+    },
+    {
+      "audience_param_tested": "Professional",
+      "status": 200,
+      "count": 41402,
+      "first_item_audience": "SSGL"
+    },
+    {
+      "audience_param_tested": "Adult",
+      "status": 200,
+      "count": 41402,
+      "first_item_audience": "SSGL"
+    },
+    {
+      "audience_param_tested": "Pre_Primary",
+      "status": 200,
+      "count": 41402,
+      "first_item_audience": "SSGL"
+    },
+    {
+      "audience_param_tested": "Young_Learner",
+      "status": 200,
+      "count": 41402,
+      "first_item_audience": "SSGL"
+    }
+  ],
+  "notes": "audience query parameter appears ignored by /vocabulary/search in anonymous session; response count remains unchanged"
+}

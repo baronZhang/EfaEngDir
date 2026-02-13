@@ -1,0 +1,45 @@
+GSE Vocabulary Fetch Summary
+==================================================
+
+Endpoint: https://english.com/gse/teacher-toolkit/user/api/v1/vocabulary/search
+Parameters: page=N, size=5000, query_string=*
+
+Execution:
+  Started: 2026-02-08T09:43:19.375548+00:00
+  Completed: 2026-02-08T09:45:03.042328+00:00
+  Duration: 103.67s
+
+Results:
+  API reported count: 41402
+  Items fetched: 41402
+  Match: YES
+  Threshold check (>= 40000): PASS
+
+Pagination:
+  Page size: 5000
+  Total pages: 9
+  Total requests: 10 (incl. 1 probe)
+  Failed pages: 0 []
+
+Files Created:
+  data/gse_vocabulary_page_1.json
+  data/gse_vocabulary_page_2.json
+  data/gse_vocabulary_page_3.json
+  data/gse_vocabulary_page_4.json
+  data/gse_vocabulary_page_5.json
+  data/gse_vocabulary_page_6.json
+  data/gse_vocabulary_page_7.json
+  data/gse_vocabulary_page_8.json
+  data/gse_vocabulary_page_9.json
+  data/gse_vocabulary_all.json (combined)
+
+Per-Page Details:
+  Page 1: HTTP 200, 5000 items, attempt 1
+  Page 2: HTTP 200, 5000 items, attempt 1
+  Page 3: HTTP 200, 5000 items, attempt 1
+  Page 4: HTTP 200, 5000 items, attempt 1
+  Page 5: HTTP 200, 5000 items, attempt 1
+  Page 6: HTTP 200, 5000 items, attempt 1
+  Page 7: HTTP 200, 5000 items, attempt 1
+  Page 8: HTTP 200, 5000 items, attempt 1
+  Page 9: HTTP 200, 1402 items, attempt 1

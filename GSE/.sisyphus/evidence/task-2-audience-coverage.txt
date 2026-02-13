@@ -1,0 +1,13 @@
+GSE Vocabulary - Audience Coverage Report
+Generated: 2026-02-08T09:45:03.042328+00:00
+Total items: 41402
+
+Audience        Count Percentage
+------------ -------- ----------
+GL              34794     84.04%
+SSGL             3513      8.49%
+YL               3095      7.48%
+
+Audience codes present: ['GL', 'SSGL', 'YL']
+Candidate codes from bundle: GL, SSGL, YL, PP, AL, PL, YLGR
+Codes found in vocabulary data: ['GL', 'SSGL', 'YL']

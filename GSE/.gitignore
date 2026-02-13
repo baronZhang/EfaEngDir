@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+.ruff_cache/
+*.png
+data/*.json
+data/exports/
+scripts/gse_grammar_insert.sql
+.DS_Store
+.opencode/

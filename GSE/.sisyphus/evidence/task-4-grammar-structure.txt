@@ -1,0 +1,57 @@
+Task 4 Grammar Structure
+========================
+
+Audience: adult_general
+HTTP: 200
+Status: ok
+Count: 456
+File: /Users/zwdm1/EfaEngDir/GSE/data/exports/grammar/gse_grammar_adult_general.json
+URL: https://english.com/gse/teacher-toolkit/user/api/v1/descriptors?filters=%7B%22gseRange%22%3A%7B%22from%22%3A%2210%22%2C%22to%22%3A%2290%22%2C%22hideEmpties%22%3Atrue%7D%2C%22syllabuses%22%3A%5B%7B%22syllabusId%22%3A%2254fe84e0070b48b42932d4c3%22%2C%22syllabusName%22%3A%22GLGR%22%2C%22description%22%3A%22Grammar%22%7D%5D%2C%22status%22%3A%5B%22published%22%5D%2C%22searchIn%22%3A%5B%22descriptor%22%2C%22additionalInformation.Grammatical+Categories%22%2C%22additionalInformation.Structure%22%2C%22additionalInformation.Variant+terms%22%5D%7D&offset=0&q=NOT+%28No+corresponding+LOs+currently+published%29&search-v2=true&sortBy=%7B%22property%22%3A%22gse%22%2C%22order%22%3A%22asc%22%2C%22urlParamName%22%3A%22gse%22%7D
+Top-level keys: count, data, isAdvanced
+Item keys: additionalInformation, attribution, books, businessSkills, communicativeCategories, created, createdBy, descriptiveId, descriptor, descriptorId, descriptorStatus, grammaticalCategories, gse, occupations, relatedDescriptors, relatedLOs, sdf, status, syllabuses, tags, updated, updatedBy
+
+Audience: academic
+HTTP: 200
+Status: ok
+Count: 1864
+File: /Users/zwdm1/EfaEngDir/GSE/data/exports/grammar/gse_grammar_academic.json
+URL: https://english.com/gse/teacher-toolkit/user/api/v1/descriptors?filters=%7B%22gseRange%22%3A%7B%22from%22%3A%2210%22%2C%22to%22%3A%2290%22%2C%22hideEmpties%22%3Atrue%7D%2C%22syllabuses%22%3A%5B%7B%22syllabusId%22%3A%2254fe84a2070b48b42932d4bd%22%2C%22syllabusName%22%3A%22AL%22%2C%22description%22%3A%22Academic%22%7D%5D%2C%22status%22%3A%5B%22published%22%5D%2C%22searchIn%22%3A%5B%22descriptor%22%2C%22additionalInformation.Grammatical+Categories%22%2C%22additionalInformation.Structure%22%2C%22additionalInformation.Variant+terms%22%5D%7D&offset=0&q=NOT+%28No+corresponding+LOs+currently+published%29&search-v2=true&sortBy=%7B%22property%22%3A%22gse%22%2C%22order%22%3A%22asc%22%2C%22urlParamName%22%3A%22gse%22%7D
+Top-level keys: count, data, isAdvanced
+Item keys: additionalInformation, attribution, books, businessSkills, communicativeCategories, created, createdBy, descriptiveId, descriptor, descriptorId, descriptorStatus, di, grammaticalCategories, gse, occupations, relatedDescriptors, relatedLOs, sdf, status, syllabuses, tags, updated, updatedBy
+
+Audience: professional
+HTTP: 200
+Status: ok
+Count: 1880
+File: /Users/zwdm1/EfaEngDir/GSE/data/exports/grammar/gse_grammar_professional.json
+URL: https://english.com/gse/teacher-toolkit/user/api/v1/descriptors?filters=%7B%22gseRange%22%3A%7B%22from%22%3A%2210%22%2C%22to%22%3A%2290%22%2C%22hideEmpties%22%3Atrue%7D%2C%22syllabuses%22%3A%5B%7B%22syllabusId%22%3A%2254fe84b8070b48b42932d4bf%22%2C%22syllabusName%22%3A%22PL%22%2C%22description%22%3A%22Professional%22%7D%5D%2C%22status%22%3A%5B%22published%22%5D%2C%22searchIn%22%3A%5B%22descriptor%22%2C%22additionalInformation.Grammatical+Categories%22%2C%22additionalInformation.Structure%22%2C%22additionalInformation.Variant+terms%22%5D%7D&offset=0&q=NOT+%28No+corresponding+LOs+currently+published%29&search-v2=true&sortBy=%7B%22property%22%3A%22gse%22%2C%22order%22%3A%22asc%22%2C%22urlParamName%22%3A%22gse%22%7D
+Top-level keys: count, data, isAdvanced
+Item keys: additionalInformation, attribution, books, businessSkills, communicativeCategories, created, createdBy, descriptiveId, descriptor, descriptorId, descriptorStatus, di, grammaticalCategories, gse, occupations, relatedDescriptors, relatedLOs, sdf, status, syllabuses, tags, updated, updatedBy
+
+Audience: young_learners
+HTTP: 200
+Status: ok
+Count: 1058
+File: /Users/zwdm1/EfaEngDir/GSE/data/exports/grammar/gse_grammar_young_learners.json
+URL: https://english.com/gse/teacher-toolkit/user/api/v1/descriptors?filters=%7B%22gseRange%22%3A%7B%22from%22%3A%2210%22%2C%22to%22%3A%2290%22%2C%22hideEmpties%22%3Atrue%7D%2C%22syllabuses%22%3A%5B%7B%22syllabusId%22%3A%2254fe84c5070b48b42932d4c1%22%2C%22syllabusName%22%3A%22YL%22%2C%22description%22%3A%22Young+Learners%22%7D%5D%2C%22status%22%3A%5B%22published%22%5D%2C%22searchIn%22%3A%5B%22descriptor%22%2C%22additionalInformation.Grammatical+Categories%22%2C%22additionalInformation.Structure%22%2C%22additionalInformation.Variant+terms%22%5D%7D&offset=0&q=NOT+%28No+corresponding+LOs+currently+published%29&search-v2=true&sortBy=%7B%22property%22%3A%22gse%22%2C%22order%22%3A%22asc%22%2C%22urlParamName%22%3A%22gse%22%7D
+Top-level keys: count, data, isAdvanced
+Item keys: additionalInformation, attribution, books, businessSkills, communicativeCategories, created, createdBy, descriptiveId, descriptor, descriptorId, descriptorStatus, di, grammaticalCategories, gse, occupations, relatedDescriptors, relatedLOs, sdf, status, syllabuses, tags, updated, updatedBy
+
+Audience: pre_primary
+HTTP: 200
+Status: ok
+Count: 99
+File: /Users/zwdm1/EfaEngDir/GSE/data/exports/grammar/gse_grammar_pre_primary.json
+URL: https://english.com/gse/teacher-toolkit/user/api/v1/descriptors?filters=%7B%22gseRange%22%3A%7B%22from%22%3A%2210%22%2C%22to%22%3A%2290%22%2C%22hideEmpties%22%3Atrue%7D%2C%22syllabuses%22%3A%5B%7B%22syllabusId%22%3A%22614c23a272a17b426c48058d%22%2C%22syllabusName%22%3A%22PP%22%2C%22description%22%3A%22Pre-Primary%22%7D%5D%2C%22status%22%3A%5B%22published%22%5D%2C%22searchIn%22%3A%5B%22descriptor%22%2C%22additionalInformation.Grammatical+Categories%22%2C%22additionalInformation.Structure%22%2C%22additionalInformation.Variant+terms%22%5D%7D&offset=0&q=NOT+%28No+corresponding+LOs+currently+published%29&search-v2=true&sortBy=%7B%22property%22%3A%22gse%22%2C%22order%22%3A%22asc%22%2C%22urlParamName%22%3A%22gse%22%7D
+Top-level keys: count, data, isAdvanced
+Item keys: additionalInformation, attribution, books, businessSkills, communicativeCategories, created, createdBy, descriptiveId, descriptor, descriptorId, descriptorStatus, grammaticalCategories, gse, gseAsterisk, occupations, relatedDescriptors, relatedLOs, sdf, status, syllabuses, tags, updated, updatedBy
+
+
+Screenshot Evidence:
+- /Users/zwdm1/EfaEngDir/GSE/.sisyphus/evidence/task-4-grammar-adult-general.png
+- /Users/zwdm1/EfaEngDir/GSE/.sisyphus/evidence/task-4-grammar-academic.png
+- /Users/zwdm1/EfaEngDir/GSE/.sisyphus/evidence/task-4-grammar-professional.png
+- /Users/zwdm1/EfaEngDir/GSE/.sisyphus/evidence/task-4-grammar-young-learners.png
+- /Users/zwdm1/EfaEngDir/GSE/.sisyphus/evidence/task-4-grammar-pre-primary.png
+
+Note: UI navigation for grammar audience could auto-rewrite query state; per-audience data extraction was validated using API-filter responses with matching audience syllabus IDs.

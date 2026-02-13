@@ -1,0 +1,119 @@
+Task 5 - GSE Table Schema Migration Evidence
+============================================
+
+Generated: 2026-02-08
+Environment: DEV (`efa_dev_db`)
+Host: 111.229.142.51:5432
+
+1) Read-only connectivity check
+-------------------------------
+- Command user: `ReadOnlyAdminEfa0201`
+- Result: `FATAL: password authentication failed for user "ReadOnlyAdminEfa0201"`
+
+2) Migration SQL executed
+-------------------------
+```sql
+ALTER TABLE IF EXISTS public.gse_learning_objectives ADD COLUMN IF NOT EXISTS gse_level TEXT;
+ALTER TABLE IF EXISTS public.gse_learning_objectives ADD COLUMN IF NOT EXISTS cefr_level TEXT;
+ALTER TABLE IF EXISTS public.gse_learning_objectives ADD COLUMN IF NOT EXISTS descriptor TEXT;
+ALTER TABLE IF EXISTS public.gse_learning_objectives ADD COLUMN IF NOT EXISTS skill TEXT;
+ALTER TABLE IF EXISTS public.gse_learning_objectives ADD COLUMN IF NOT EXISTS audience_type TEXT;
+ALTER TABLE IF EXISTS public.gse_learning_objectives ADD COLUMN IF NOT EXISTS source_id TEXT;
+ALTER TABLE IF EXISTS public.gse_learning_objectives ADD COLUMN IF NOT EXISTS source_url TEXT;
+
+ALTER TABLE IF EXISTS public.gse_grammar ADD COLUMN IF NOT EXISTS gse_level TEXT;
+ALTER TABLE IF EXISTS public.gse_grammar ADD COLUMN IF NOT EXISTS cefr_level TEXT;
+ALTER TABLE IF EXISTS public.gse_grammar ADD COLUMN IF NOT EXISTS grammar_topic TEXT;
+ALTER TABLE IF EXISTS public.gse_grammar ADD COLUMN IF NOT EXISTS can_do_statement TEXT;
+ALTER TABLE IF EXISTS public.gse_grammar ADD COLUMN IF NOT EXISTS audience_type TEXT;
+ALTER TABLE IF EXISTS public.gse_grammar ADD COLUMN IF NOT EXISTS source_id TEXT;
+ALTER TABLE IF EXISTS public.gse_grammar ADD COLUMN IF NOT EXISTS source_url TEXT;
+
+ALTER TABLE IF EXISTS public.gse_vocabulary ADD COLUMN IF NOT EXISTS word TEXT;
+ALTER TABLE IF EXISTS public.gse_vocabulary ADD COLUMN IF NOT EXISTS part_of_speech TEXT;
+ALTER TABLE IF EXISTS public.gse_vocabulary ADD COLUMN IF NOT EXISTS gse_level TEXT;
+ALTER TABLE IF EXISTS public.gse_vocabulary ADD COLUMN IF NOT EXISTS cefr_level TEXT;
+ALTER TABLE IF EXISTS public.gse_vocabulary ADD COLUMN IF NOT EXISTS definition TEXT;
+ALTER TABLE IF EXISTS public.gse_vocabulary ADD COLUMN IF NOT EXISTS topic TEXT;
+ALTER TABLE IF EXISTS public.gse_vocabulary ADD COLUMN IF NOT EXISTS audience_type TEXT;
+ALTER TABLE IF EXISTS public.gse_vocabulary ADD COLUMN IF NOT EXISTS source_id TEXT;
+ALTER TABLE IF EXISTS public.gse_vocabulary ADD COLUMN IF NOT EXISTS source_url TEXT;
+```
+
+Execution output notes:
+- All statements executed successfully.
+- PostgreSQL emitted `NOTICE ... already exists, skipping` for all required columns (schema already had each required column at execution time).
+
+3) Post-migration column lists
+------------------------------
+gse_learning_objectives:
+- id
+- descriptor_id
+- descriptive_id
+- descriptor
+- gse
+- cefr
+- attribution
+- syllabuses
+- tags
+- additional_information
+- payload
+- create_time
+- update_time
+- gse_level
+- cefr_level
+- skill
+- audience_type
+- source_id
+- source_url
+
+gse_grammar:
+- id
+- descriptor_id
+- descriptive_id
+- descriptor
+- gse
+- cefr
+- syllabuses
+- tags
+- additional_information
+- payload
+- create_time
+- update_time
+- gse_level
+- cefr_level
+- grammar_topic
+- can_do_statement
+- audience_type
+- source_id
+- source_url
+
+gse_vocabulary:
+- id
+- item_id
+- expression
+- definition
+- gse
+- cefr
+- audience
+- grammatical_categories
+- topics
+- payload
+- create_time
+- update_time
+- word
+- part_of_speech
+- gse_level
+- cefr_level
+- topic
+- audience_type
+- source_id
+- source_url
+
+4) Required-column verification
+-------------------------------
+All required columns are present (`OK`) in all 3 tables after migration:
+
+- gse_learning_objectives: gse_level, cefr_level, descriptor, skill, audience_type, source_id, source_url
+- gse_grammar: gse_level, cefr_level, grammar_topic, can_do_statement, audience_type, source_id, source_url
+- gse_vocabulary: word, part_of_speech, gse_level, cefr_level, definition, topic, audience_type, source_id, source_url

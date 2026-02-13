@@ -1,0 +1,199 @@
+Task 3 - GSE Learning Objectives Export - File Structure
+============================================================
+Generated: 2026-02-08
+
+AUDIENCE STATUS SUMMARY
+------------------------------------------------------------
+| Audience       | Status   | Row Count | Primary Artifact | Screenshot |
+|----------------|----------|-----------|------------------|------------|
+| Academic       | Exported | 2070      | gse_lo_academic.json | task-3-lo-academic.png |
+| Adult General  | Exported | 1619      | gse_lo_adult_general.json | task-3-lo-adult-general.png |
+| Pre-Primary    | Exported | 99        | gse_lo_pre_primary.json | task-3-lo-pre-primary.png |
+| Professional   | Exported | 2086      | gse_lo_professional.json | task-3-lo-professional.png |
+| Young Learners | Exported | 1618      | gse_lo_young_learners.json | task-3-lo-young-learners.png |
+------------------------------------------------------------
+
+Source: https://english.com/gse/teacher-toolkit/user/lo
+Method: API GET /api/v1/descriptors with audience filters
+
+EXPORT FILES
+------------------------------------------------------------
+
+File: data/exports/learning_objectives/gse_lo_adult_general.json
+  Audience: Adult General (GL)
+  Row count: 1619
+  File size: 12,610,208 bytes (12.0 MB)
+  Format: JSON (dict with keys: count, data, isAdvanced)
+  Headers/fields per item (23):
+    - additionalInformation
+    - attribution
+    - books
+    - businessSkills
+    - communicativeCategories
+    - created
+    - createdBy
+    - descriptiveId
+    - descriptor
+    - descriptorId
+    - descriptorStatus
+    - di
+    - grammaticalCategories
+    - gse
+    - occupations
+    - relatedDescriptors
+    - relatedLOs
+    - sdf
+    - status
+    - syllabuses
+    - tags
+    - updated
+    - updatedBy
+
+File: data/exports/learning_objectives/gse_lo_academic.json
+  Audience: Academic (AL)
+  Row count: 2070
+  File size: 14,710,204 bytes (14.0 MB)
+  Format: JSON (dict with keys: count, data, isAdvanced)
+  Headers/fields per item (23):
+    - additionalInformation
+    - attribution
+    - books
+    - businessSkills
+    - communicativeCategories
+    - created
+    - createdBy
+    - descriptiveId
+    - descriptor
+    - descriptorId
+    - descriptorStatus
+    - di
+    - grammaticalCategories
+    - gse
+    - occupations
+    - relatedDescriptors
+    - relatedLOs
+    - sdf
+    - status
+    - syllabuses
+    - tags
+    - updated
+    - updatedBy
+
+File: data/exports/learning_objectives/gse_lo_professional.json
+  Audience: Professional (PL)
+  Row count: 2086
+  File size: 16,965,003 bytes (16.2 MB)
+  Format: JSON (dict with keys: count, data, isAdvanced)
+  Headers/fields per item (23):
+    - additionalInformation
+    - attribution
+    - books
+    - businessSkills
+    - communicativeCategories
+    - created
+    - createdBy
+    - descriptiveId
+    - descriptor
+    - descriptorId
+    - descriptorStatus
+    - di
+    - grammaticalCategories
+    - gse
+    - occupations
+    - relatedDescriptors
+    - relatedLOs
+    - sdf
+    - status
+    - syllabuses
+    - tags
+    - updated
+    - updatedBy
+
+File: data/exports/learning_objectives/gse_lo_young_learners.json
+  Audience: Young Learners (YL)
+  Row count: 1618
+  File size: 6,342,493 bytes (6.0 MB)
+  Format: JSON (dict with keys: count, data, isAdvanced)
+  Headers/fields per item (23):
+    - additionalInformation
+    - attribution
+    - books
+    - businessSkills
+    - communicativeCategories
+    - created
+    - createdBy
+    - descriptiveId
+    - descriptor
+    - descriptorId
+    - descriptorStatus
+    - di
+    - grammaticalCategories
+    - gse
+    - occupations
+    - relatedDescriptors
+    - relatedLOs
+    - sdf
+    - status
+    - syllabuses
+    - tags
+    - updated
+    - updatedBy
+
+File: data/exports/learning_objectives/gse_lo_pre_primary.json
+  Audience: Pre-Primary (PP)
+  Row count: 99
+  File size: 265,006 bytes (0.3 MB)
+  Format: JSON (dict with keys: count, data, isAdvanced)
+  Headers/fields per item (23):
+    - additionalInformation
+    - attribution
+    - books
+    - businessSkills
+    - communicativeCategories
+    - created
+    - createdBy
+    - descriptiveId
+    - descriptor
+    - descriptorId
+    - descriptorStatus
+    - grammaticalCategories
+    - gse
+    - gseAsterisk
+    - occupations
+    - relatedDescriptors
+    - relatedLOs
+    - sdf
+    - status
+    - syllabuses
+    - tags
+    - updated
+    - updatedBy
+
+TOTAL LEARNING OBJECTIVES: 7492
+
+SUPPLEMENTARY FILES
+------------------------------------------------------------
+File: data/exports/learning_objectives/gse_lo_adult_general.xlsx
+  Audience: Adult General (GL) - partial UI export
+  Row count: 400 (UI max selection limit)
+  File size: 22,835 bytes
+  Note: UI limits export to 400 items at a time; API JSON is the complete dataset
+
+SCREENSHOT EVIDENCE
+------------------------------------------------------------
+  .sisyphus/evidence/task-3-lo-initial-page.png: Initial LO page load [1,030,942 bytes]
+  .sisyphus/evidence/task-3-lo-adult-general.png: Adult General - 1413 UI results [193,114 bytes]
+  .sisyphus/evidence/task-3-lo-academic.png: Academic - 1864 UI results [195,132 bytes]
+  .sisyphus/evidence/task-3-lo-professional.png: Professional - 1880 UI results [195,795 bytes]
+  .sisyphus/evidence/task-3-lo-young-learners.png: Young Learners - 1058 UI results [212,231 bytes]
+  .sisyphus/evidence/task-3-lo-pre-primary.png: Pre-Primary - 99 UI results [211,210 bytes]
+
+NOTES
+------------------------------------------------------------
+- UI result counts are lower than API counts because UI filters out
+  items with "No corresponding LOs currently published" via q= param
+- API JSON contains complete unfiltered data for each audience
+- All JSON files validated: non-empty, all required fields present
+  (descriptorId, descriptor, tags, gse, syllabuses)
+- Pre-Primary has extra field "gseAsterisk" not present in other audiences
+- Professional audience has extra "Choose Job Role" filter in UI
