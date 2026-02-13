@@ -1,0 +1,41 @@
+{
+  "environments": {
+    "SIT": {
+      "server": "10.0.0.1",
+      "port": 51502,
+      "database": "okp2"
+    },
+    "UAT": {
+      "server": "10.0.0.1",
+      "port": 51508,
+      "database": "okp"
+    },
+    "Premain": {
+      "server": "10.0.0.1",
+      "port": 51508,
+      "database": "okp_2_251025_2"
+    },
+    "Prod": {
+      "server": "10.0.0.1",
+      "port": 51569,
+      "database": "OKP_PRD",
+      "user": "okp_pool_user",
+      "password": "P@ssw0rd1234567890"
+    }
+  },
+  "credentials": {
+    "user": "ReadOnlyAdminOKP0201",
+    "password": "Abcd1234567890"
+  },
+  "excluded_types": [
+    "text",
+    "ntext",
+    "image",
+    "varbinary",
+    "binary",
+    "xml",
+    "geography",
+    "geometry",
+    "hierarchyid"
+  ]
+}
