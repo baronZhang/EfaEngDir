@@ -1,0 +1,18 @@
+
+========== Population Summary ==========
+  Units:             60
+  Merged units:      37
+  Lessons:           323
+  Lesson-Vocab:      1785
+  Lesson-Grammar:    887
+  Vocab Pool:        31583
+
+  Per-level breakdown:
+    Level DB-ID 1: 10 units, 54 lessons
+    Level DB-ID 2: 10 units, 52 lessons
+    Level DB-ID 3: 10 units, 52 lessons
+    Level DB-ID 4: 10 units, 55 lessons
+    Level DB-ID 5: 10 units, 55 lessons
+    Level DB-ID 6: 10 units, 55 lessons
+=========================================
+

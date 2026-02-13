@@ -1,0 +1,12 @@
+        tablename        
+-------------------------
+ user_adaptive_events
+ user_course_progress
+ user_grammar_mastery
+ user_lesson_completions
+ user_vocabulary_mastery
+(5 rows)
+
+-- Verified: All 5 user progress tables exist after migration 008.
+-- Migration: sql/008_user_progress_tables_plan_alignment.sql
+-- Date: 2026-02-08

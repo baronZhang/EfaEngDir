@@ -1,0 +1,61 @@
+       check_name        
+-------------------------
+ lesson_vocab_violations
+(1 row)
+
+ lesson_id | vocab_count 
+-----------+-------------
+(0 rows)
+
+        check_name         
+---------------------------
+ lesson_grammar_violations
+(1 row)
+
+ lesson_id | grammar_count 
+-----------+---------------
+(0 rows)
+
+ check_name 
+------------
+ na_leakage
+(1 row)
+
+ bad_rows 
+----------
+        0
+(1 row)
+
+     check_name      
+---------------------
+ vocab_pool_by_level
+(1 row)
+
+ code | pool_size 
+------+-----------
+ A1   |       586
+ A2   |      1105
+ B1   |      3812
+ B2   |     12463
+ C1   |     13310
+ C2   |       307
+(6 rows)
+
+      check_name       
+-----------------------
+ duplicate_vocab_check
+(1 row)
+
+ lesson_id | gse_vocabulary_id | dupes 
+-----------+-------------------+-------
+(0 rows)
+
+     check_name     
+--------------------
+ unit_lesson_counts
+(1 row)
+
+ id | title | lesson_count 
+----+-------+--------------
+(0 rows)
+

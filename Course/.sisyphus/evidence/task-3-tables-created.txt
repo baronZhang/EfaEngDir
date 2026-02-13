@@ -1,0 +1,55 @@
+Task 3 Verification: Tables Created
+=====================================
+Date: 2026-02-08
+
+All 8 course structure tables exist:
+  cefr_levels
+  cefr_sub_levels
+  lesson_grammar
+  lesson_vocabulary
+  lessons
+  topics
+  units
+  vocabulary_pool
+
+CEFR Levels (6 rows):
+  A1 | Beginner           | sort=1 | GSE 22-29
+  A2 | Elementary         | sort=2 | GSE 30-42
+  B1 | Intermediate       | sort=3 | GSE 43-58
+  B2 | Upper Intermediate | sort=4 | GSE 59-75
+  C1 | Advanced           | sort=5 | GSE 76-84
+  C2 | Proficiency        | sort=6 | GSE 85-90
+
+CEFR Sub-levels (10 rows):
+  <A1 | parent=A1 | sort=1  | GSE 10-21
+  A1  | parent=A1 | sort=2  | GSE 22-29
+  A2  | parent=A2 | sort=3  | GSE 30-35
+  A2+ | parent=A2 | sort=4  | GSE 36-42
+  B1  | parent=B1 | sort=5  | GSE 43-50
+  B1+ | parent=B1 | sort=6  | GSE 51-58
+  B2  | parent=B2 | sort=7  | GSE 59-66
+  B2+ | parent=B2 | sort=8  | GSE 67-75
+  C1  | parent=C1 | sort=9  | GSE 76-84
+  C2  | parent=C2 | sort=10 | GSE 85-90
+
+Topics: 67 rows (target >=50) ✓
+  Populated from GSE vocabulary L1 topics (all audiences)
+  Sample: Actions, Ways of organizing discourse, Animals, Body and health, ...
+
+Indexes: 16 custom indexes created on FK/query columns ✓
+
+FK Constraints: 8 foreign key constraints verified ✓
+  cefr_sub_levels.parent_level_id -> cefr_levels
+  units.cefr_level_id -> cefr_levels
+  units.topic_id -> topics
+  lessons.unit_id -> units
+  lesson_vocabulary.lesson_id -> lessons
+  lesson_grammar.lesson_id -> lessons
+  vocabulary_pool.cefr_level_id -> cefr_levels
+  vocabulary_pool.topic_id -> topics
+
+Original tables untouched:
+  gse_vocabulary:         41,402 rows
+  evp_word_senses:       141,923 rows
+  egp_grammar_items:       1,239 rows
+  v_clean_gse_vocabulary: 33,490 rows

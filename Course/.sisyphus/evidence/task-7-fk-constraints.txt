@@ -1,0 +1,20 @@
+       table_name        |     column_name      | referenced_table  | referenced_column 
+-------------------------+----------------------+-------------------+-------------------
+ user_adaptive_events    | from_unit_id         | units             | id
+ user_adaptive_events    | to_unit_id           | units             | id
+ user_adaptive_events    | user_id              | users             | id
+ user_course_progress    | cefr_level_id        | cefr_levels       | id
+ user_course_progress    | current_lesson_id    | lessons           | id
+ user_course_progress    | current_unit_id      | units             | id
+ user_course_progress    | user_id              | users             | id
+ user_grammar_mastery    | user_id              | users             | id
+ user_lesson_completions | lesson_id            | lessons           | id
+ user_lesson_completions | user_id              | users             | id
+ user_vocabulary_mastery | lesson_vocabulary_id | lesson_vocabulary | id
+ user_vocabulary_mastery | user_id              | users             | id
+(12 rows)
+
+-- Verified: 12 FK constraints across 5 user_* tables (excludes user_auths).
+-- All FK references correct: users(bigint), cefr_levels/units/lessons/lesson_vocabulary(integer).
+-- Migration: sql/008_user_progress_tables_plan_alignment.sql
+-- Date: 2026-02-08

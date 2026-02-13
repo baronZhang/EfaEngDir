@@ -1,0 +1,52 @@
+       table_name        |     column_name      |        data_type         | is_nullable |                   column_default                    
+-------------------------+----------------------+--------------------------+-------------+-----------------------------------------------------
+ user_adaptive_events    | id                   | integer                  | NO          | nextval('user_adaptive_events_id_seq'::regclass)
+ user_adaptive_events    | user_id              | bigint                   | NO          | 
+ user_adaptive_events    | event_type           | character varying        | NO          | 
+ user_adaptive_events    | from_unit_id         | integer                  | YES         | 
+ user_adaptive_events    | to_unit_id           | integer                  | YES         | 
+ user_adaptive_events    | reason               | text                     | YES         | 
+ user_adaptive_events    | created_at           | timestamp with time zone | YES         | now()
+ user_course_progress    | id                   | integer                  | NO          | nextval('user_course_progress_id_seq'::regclass)
+ user_course_progress    | user_id              | bigint                   | NO          | 
+ user_course_progress    | cefr_level_id        | integer                  | NO          | 
+ user_course_progress    | current_unit_id      | integer                  | YES         | 
+ user_course_progress    | current_lesson_id    | integer                  | YES         | 
+ user_course_progress    | status               | character varying        | YES         | 'in_progress'::character varying
+ user_course_progress    | started_at           | timestamp with time zone | YES         | 
+ user_course_progress    | completed_at         | timestamp with time zone | YES         | 
+ user_grammar_mastery    | id                   | integer                  | NO          | nextval('user_grammar_mastery_id_seq'::regclass)
+ user_grammar_mastery    | user_id              | bigint                   | NO          | 
+ user_grammar_mastery    | egp_grammar_item_id  | integer                  | YES         | 
+ user_grammar_mastery    | mastery_level        | integer                  | YES         | 0
+ user_grammar_mastery    | next_review_at       | timestamp with time zone | YES         | 
+ user_grammar_mastery    | review_count         | integer                  | YES         | 0
+ user_grammar_mastery    | last_reviewed_at     | timestamp with time zone | YES         | 
+ user_grammar_mastery    | created_at           | timestamp with time zone | YES         | now()
+ user_lesson_completions | id                   | integer                  | NO          | nextval('user_lesson_completions_id_seq'::regclass)
+ user_lesson_completions | user_id              | bigint                   | NO          | 
+ user_lesson_completions | lesson_id            | integer                  | NO          | 
+ user_lesson_completions | score                | integer                  | YES         | 
+ user_lesson_completions | completed_at         | timestamp with time zone | YES         | now()
+ user_lesson_completions | time_spent_seconds   | integer                  | YES         | 
+ user_vocabulary_mastery | id                   | integer                  | NO          | nextval('user_vocabulary_mastery_id_seq'::regclass)
+ user_vocabulary_mastery | user_id              | bigint                   | NO          | 
+ user_vocabulary_mastery | lesson_vocabulary_id | integer                  | YES         | 
+ user_vocabulary_mastery | gse_vocabulary_id    | integer                  | YES         | 
+ user_vocabulary_mastery | evp_word_sense_id    | integer                  | YES         | 
+ user_vocabulary_mastery | mastery_level        | integer                  | YES         | 0
+ user_vocabulary_mastery | next_review_at       | timestamp with time zone | YES         | 
+ user_vocabulary_mastery | review_count         | integer                  | YES         | 0
+ user_vocabulary_mastery | last_reviewed_at     | timestamp with time zone | YES         | 
+ user_vocabulary_mastery | created_at           | timestamp with time zone | YES         | now()
+(39 rows)
+
+-- Verified: 39 columns across 5 tables. All match Task 7 plan exactly.
+-- Key corrections from migration 007 → 008:
+--   - user_course_progress: removed completed_units_count, overall_mastery_score, last_activity_at, updated_at; added cefr_level_id(NOT NULL), status, started_at, completed_at, UNIQUE(user_id, cefr_level_id)
+--   - user_lesson_completions: removed completion_status column
+--   - user_vocabulary_mastery: evp_word_sense_id UUID→INTEGER, gse_vocabulary_id UUID→INTEGER; removed retention_score, updated_at; added lesson_vocabulary_id FK
+--   - user_grammar_mastery: egp_grammar_item_id UUID→INTEGER; removed updated_at
+--   - user_adaptive_events: event_type VARCHAR(30) was VARCHAR(50); from_unit_id/to_unit_id with FK to units
+-- Migration: sql/008_user_progress_tables_plan_alignment.sql
+-- Date: 2026-02-08

@@ -1,0 +1,12 @@
+
+========== Verification Report ==========
+  [PASS] levels_have_units: A1=10, A2=10, B1=10, B2=10, C1=10, C2=10
+  [PASS] unit_lesson_counts_5_to_7: All 60 units have 5-7 lessons
+  [PASS] lesson_vocab_counts_5_to_7: All 323 lessons have 5-7 new vocab items
+  [PASS] no_duplicate_vocab_in_lesson: No duplicates
+  [PASS] no_na_or_wrong_audience: Clean — no N/A leaks
+  [PASS] vocab_pool_populated: A1=586, A2=1105, B1=3812, B2=12463, C1=13310, C2=307
+
+  Result: 6/6 checks passed
+=========================================
+
